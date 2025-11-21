@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Smart Meal Planner — Results</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header: page title and quick description -->
+  <header>
+    <h1>Your Daily Calories & Meal Suggestions</h1>
+    <p class="subtitle">Calculated locally + Recipes from Spoonacular</p>
+  </header>
+
+  <main>
+
+    <!-- Section 1: Summary of user profile + calculated calories -->
+    <section class="card">
+      <h2>1) Summary</h2>
+
+      <!-- JS will insert the summary data here -->
+      <div id="summary" class="results"></div>
+
+      <!-- Back button to return to the input page -->
+      <div class="actions">
+        <a href="index.html"><button>← Back</button></a>
+      </div>
+    </section>
+
+    <!-- Section 2: User can adjust calorie targets per meal -->
+    <section class="card">
+      <h2>2) Meal Targets</h2>
+
+      <!-- Inputs for meal calories + number of results -->
+      <div class="grid">
+        <label>Breakfast kcal target
+          <input id="kcalBreakfast" type="number" min="200" max="1200" />
+        </label>
+
+        <label>Lunch kcal target
+          <input id="kcalLunch" type="number" min="300" max="1500" />
+        </label>
+
+        <label>Dinner kcal target
+          <input id="kcalDinner" type="number" min="300" max="1500" />
+        </label>
+
+        <label>Results per meal
+          <input id="count" type="number" min="1" max="8" value="3" />
+        </label>
+      </div>
+
+      <!-- Buttons: fetch meals, clear meals, download PDF -->
+      <div class="actions">
+        <button id="fetchMealsBtn">Fetch Meal Ideas</button>
+        <button id="clearMealsBtn" title="Double click to clear">Clear</button>
+        <button id="downloadPdfBtn">Download PDF</button>
+      </div>
+
+      <!-- Status box to show errors or success messages -->
+      <div id="apiStatus" class="status"></div>
+    </section>
+
+    <!-- Section 3: Breakfast results from API -->
+    <section class="card">
+      <h2>3) Breakfast</h2>
+      <div id="breakfastList" class="results"></div>
+    </section>
+
+    <!-- Section 4: Lunch results -->
+    <section class="card">
+      <h2>4) Lunch</h2>
+      <div id="lunchList" class="results"></div>
+    </section>
+
+    <!-- Section 5: Dinner results -->
+    <section class="card">
+      <h2>5) Dinner</h2>
+      <div id="dinnerList" class="results"></div>
+    </section>
+
+  </main>
+
+  <!-- Link to the JS file that handles API + DOM updates -->
+  <script src="results.js"></script>
+</body>
+</html>

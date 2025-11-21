@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Smart Meal Planner — Inputs</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Smart Meal Planner</h1>
+
+    <p style="
+      margin:10px auto 0;
+      max-width:650px;
+      text-align:center;
+      color:var(--muted);
+      font-size:15px;
+      line-height:1.6;
+    ">
+      A simple platform designed by shiraz to help you understand your body better.
+      It calculates your daily calorie needs with accuracy and recommends meals that
+      fit your lifestyle — all through a clean, smooth, and easy-to-use interface.
+    </p>
+
+    <p class="subtitle" style="margin-top:8px;">
+      Enter your information below to get started
+    </p>
+  </header>
+
+
+  <main>
+
+    <!-- Profile Section -->
+    <section class="card">
+      <h2>1) Your Profile</h2>
+
+      <div class="grid">
+
+        <label>Gender
+          <select id="sex" required>
+            <option value="" disabled selected>Choose</option>
+            <option value="F">Female</option>
+            <option value="M">Male</option>
+          </select>
+        </label>
+
+        <label>Weight (kg)
+          <input id="weight" type="number" min="30" max="250" step="0.1" placeholder="..." required />
+        </label>
+
+        <label>Height (cm)
+          <input id="height" type="number" min="120" max="220" placeholder="..." required />
+        </label>
+
+        <label>Activity level
+          <select id="activity" required>
+            <option value="" disabled selected>Select</option>
+            <option value="low">Low (little/no exercise)</option>
+            <option value="moderate">Moderate (3–5x/week)</option>
+            <option value="high">High (hard exercise)</option>
+          </select>
+        </label>
+
+        <label>Goal
+          <select id="goal" required>
+            <option value="cut">Cut (-15%)</option>
+            <option value="maintain" selected>Maintain</option>
+            <option value="bulk">Bulk (+12%)</option>
+          </select>
+        </label>
+
+        <label>Age (years)
+          <input id="age" type="number" min="10" max="100" placeholder="..." />
+        </label>
+
+      </div>
+    </section>
+
+
+    <!-- Buttons -->
+    <section class="card">
+      <div class="actions">
+        <button id="continueBtn">Continue → Results</button>
+        <button id="clearBtn" title="Double click to clear">Clear</button>
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- Cards Section -->
+  <section class="card" style="padding:28px; margin-top:25px;">
+    <h2 style="text-align:center; margin-bottom:22px;">Why Choose Smart Meal Planner?</h2>
+
+    <div style="
+      display:flex;
+      gap:20px;
+      justify-content:space-between;
+      flex-wrap:wrap;
+    ">
+
+      <div style="
+        flex:1; min-width:260px;
+        background:rgba(255,255,255,0.04);
+        border:1px solid rgba(210,167,109,0.25);
+        padding:20px; border-radius:16px;
+        box-shadow:0 8px 20px rgba(0,0,0,0.35);
+      ">
+        <h3 style="color:var(--accent); margin:0 0 8px;">Personalized Meal Ideas</h3>
+        <p style="color:var(--muted); line-height:1.6;">
+          Get fresh, delicious meal suggestions tailored to your body, goals, and lifestyle.
+        </p>
+      </div>
+
+      <div style="
+        flex:1; min-width:260px;
+        background:rgba(255,255,255,0.04);
+        border:1px solid rgba(210,167,109,0.25);
+        padding:20px; border-radius:16px;
+        box-shadow:0 8px 20px rgba(0,0,0,0.35);
+      ">
+        <h3 style="color:var(--accent); margin:0 0 8px;">Balanced & Nutritious</h3>
+        <p style="color:var(--muted); line-height:1.6;">
+          Your calorie target and macros are built into every recommendation.
+        </p>
+      </div>
+
+      <div style="
+        flex:1; min-width:260px;
+        background:rgba(255,255,255,0.04);
+        border:1px solid rgba(210,167,109,0.25);
+        padding:20px; border-radius:16px;
+        box-shadow:0 8px 20px rgba(0,0,0,0.35);
+      ">
+        <h3 style="color:var(--accent); margin:0 0 8px;">Simple, Elegant Experience</h3>
+        <p style="color:var(--muted); line-height:1.6;">
+          A warm, minimalist design that keeps nutrition easy and stress-free.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+
+  <script src="app.js"></script>
+</body>
+</html>
